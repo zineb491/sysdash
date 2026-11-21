@@ -2,7 +2,7 @@
 #!/bin/bash
 
 # Chargement des fichiers contenant les fonctions du projet
-source monitor.sh
+source monitoring.sh
 source logs.sh
 source audit.sh
 source menu.sh
