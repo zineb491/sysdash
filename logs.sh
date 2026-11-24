@@ -1,4 +1,4 @@
-# !/bin/bash
+#!/bin/bash
 # logs.sh - Module d'analyse des logs de SYSDASH
 # Fournit la fonction logs_analyse , appelee depuis menu.sh (option 2).
 # Elle lit deux fichiers places a cote du script : access.log et auth_test.log
