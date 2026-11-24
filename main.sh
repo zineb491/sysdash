@@ -1,6 +1,4 @@
-
 #!/bin/bash
-
 # Chargement des fichiers contenant les fonctions du projet
 source monitoring.sh
 source logs.sh
