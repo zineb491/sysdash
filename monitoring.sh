@@ -1,26 +1,6 @@
 #!/bin/bash
-# =====================================================================
-# monitoring.sh - Module "Monitoring" du projet sysdash
 # Rôle : afficher CPU, mémoire (RAM/Swap), charge et processus
-#        en lisant directement /proc (sans ps ni top).
-#
-# Ce fichier est un MODULE : il ne fait rien tant qu'on n'appelle pas
-# ses fonctions. Les autres fichiers du groupe l'utilisent ainsi :
-#       source ./monitoring.sh
-#       monitoring_menu            # sous-menu monitoring (pour menu.sh)
-#       monitoring_boucle cpu 2    # moniteur en direct (tri, intervalle)
-#       monitoring_rapport mem     # un seul affichage
-#       monitoring_help            # aide (pour l'option --help de main.sh)
-#
-# Test seul :  ./monitoring.sh         -> sous-menu
-#              ./monitoring.sh cpu 2   -> moniteur en direct
-#              ./monitoring.sh --help  -> aide
-# Codes de retour : 0 = OK, 2 = argument invalide
-# Toutes les fonctions commencent par "monitoring_" pour éviter les
-# conflits de noms avec les fichiers des autres membres.
-# =====================================================================
 
-# ---------- Aide ----------
 monitoring_help() {
     echo "Monitoring : affiche CPU, RAM/Swap, charge et top processus (lecture de /proc)"
     echo "  Usage direct : monitoring.sh [cpu|mem] [secondes]"
