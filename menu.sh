@@ -1,14 +1,4 @@
 #!/bin/bash
-# ============================================================
-# menu.sh - Menu principal de SYSDASH (tableau de bord système)
-# Projet 1 - Systèmes d'Exploitation (UIR / ESIN)
-#
-# Rôle : afficher un menu en boucle, lire le choix de
-#        l'utilisateur et lancer l'option correspondante.
-# Usage : ./menu.sh [--help]
-# Codes de retour : 0 = sortie normale, 1 = option inconnue,
-#                   130 = interruption (Ctrl+C)
-# ============================================================
 #Charge les modules : monitoring (CPU, memoire...), audit (permissions) et logs (analyse)  
 source "$(dirname "$0")/monitoring.sh"
 source "$(dirname "$0")/audit.sh"
