@@ -1,6 +1,4 @@
-
 #!/bin/bash
-
 # Fonction d'audit des permissions
 audit_permissions() {
     local choix
