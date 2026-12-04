@@ -6,8 +6,8 @@ logs_analyse() {
 # Chemins des fichiers de logs : meme dossier que logs.sh
 # (BASH_SOURCE[0] = ce fichier , meme quand il est charge par source)
 # "Local" : variables visibles seulement dans la fonction 
-  local acces="$(dirname "${BASH_SOURCE[0]}")/access.log"
-  local auth="$(dirname "${BASH_SOURCE[0]}")/auth_test.log"
+  local acces="$(dirname "${BASH_SOURCE[0]}")/../access.log"
+  local auth="$(dirname "${BASH_SOURCE[0]}")/../auth_test.log"
 # --- 1. Top 5 des adresses IP ---
   echo "====== TOP 5 DES ADRESSES IP ======"
 # awk garde la colonne 1 (L'IP), sort regroupe les IP identiques,

@@ -94,8 +94,8 @@ monitoring_rapport() {
 # $1 = tri (cpu|mem)   $2 = intervalle en secondes
 monitoring_boucle() {
     local tri="${1:-cpu}" intervalle="${2:-2}" ancien_trap
-    case "$tri"in cpu|mem) ;; *) echo"Erreur : tri invalide '$tri' (cpu|mem)" >&2; return 2 ;; esac
-    case "$intervalle"in ''|*[!0-9]*|0) echo"Erreur : intervalle invalide '$intervalle'" >&2; return 2 ;; esac
+    case "$tri" in cpu|mem) ;; *) echo "Erreur : tri invalide '$tri' (cpu|mem)" >&2; return 2 ;; esac
+    case "$intervalle" in ''|*[!0-9]*|0) echo "Erreur : intervalle invalide '$intervalle'" >&2; return 2 ;; esac
 
     # Sortie propre : Ctrl+C arrête seulement la boucle (on garde l'ancien trap)
     ancien_trap=$(trap -p INT)
@@ -139,7 +139,7 @@ monitoring_menu() {
 }
 
 # ---------- Lancement direct (pour tester son fichier seul) ----------
-if [ "${BASH_SOURCE[0]}"="$0" ]; then
+if [ "${BASH_SOURCE[0]}" = "$0" ]; then
     case "$1" in
         "")          monitoring_menu ;;
         --help|-h)   monitoring_help ;;
