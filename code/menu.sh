@@ -34,7 +34,7 @@ nettoyer() {
 # Intercepte Ctrl+C (INT) et l'arrêt système (TERM)
 trap nettoyer INT TERM
 # Gestion des arguments : --help affiche l'aide, tout autre argument est une erreur (code 1)
-if [ "$1" = "--help" ]; then
+if [ "$1"="--help" ]; then
     afficher_aide
     exit 0
 elif [ -n "$1" ]; then

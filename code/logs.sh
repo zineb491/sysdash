@@ -18,13 +18,13 @@ logs_analyse() {
 # --- 2. Erreurs 404 (page introuvable) ---
   echo "====== ERREURS 404 ======"
 # Nombre total de lignes contenant le code 404
-  grep -c " 404 " "$acces"
+  grep -c "404" "$acces"
 # Detail : IP du visiteur ($1) et page demandee ($7)
-  grep " 404 " "$acces" | awk '{print $1, $7}'
+  grep "404" "$acces" | awk '{print $1, $7}'
 
 # --- 3. Echecs d'authentification ---
   echo "====== ÉCHECS D'AUTHENTIFICATION ======"
-# grep garde les lignes "Failed password" , sed extrait l' IP qui suit "from",
+# grep garde les lignes "Failed password", sed extrait l' IP qui suit"from",
 # puis on compte et on trie comme pour le top des IP
   grep "Failed password" "$auth" | sed -E 's/.* from ([0-9.]+) .*/\1/' | sort | uniq -c | sort -nr
 }
