@@ -12,7 +12,7 @@ Le projet est organisé autour de scripts lancés depuis un point d'entrée:
 -`access.log` et `auth_test.log`:Fichiers de logs d'exemple utilisés par l'analyse de logs.
 
 ## Instructions d'exécution
-###Cloner et se placer dans le dépôt 
+Cloner et se placer dans le dépôt 
 ```bash
 git clone [https://github.com/zineb491/sysdash.git](https://github.com/zineb491/sysdash.git)
 cd sysdash
