@@ -17,8 +17,3 @@ Cloner et se placer dans le dépôt
 git clone [https://github.com/zineb491/sysdash.git](https://github.com/zineb491/sysdash.git)
 cd sysdash
 ./code/main.sh
-## Démonstration
-
-Une vidéo de démonstration (`demo.mp4`) est disponible dans le dépôt :
-
-- [Télécharger ou ouvrir la vidéo de démonstration (raw)](https://raw.githubusercontent.com/zineb491/sysdash/main/demo.mp4)
