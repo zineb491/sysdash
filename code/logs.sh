@@ -1,9 +1,9 @@
 #!/bin/bash
 # logs.sh - Module d'analyse des logs de SYSDASH
 # Fournit la fonction logs_analyse , appelee depuis menu.sh (option 2).
-# Elle lit deux fichiers places a cote du script : access.log et auth_test.log
+# Elle lit deux fichiers places dans le dossier parent: access.log et auth_test.log
 logs_analyse() {
-# Chemins des fichiers de logs : meme dossier que logs.sh
+# Chemins des fichiers de logs : dossier parent via ../
 # (BASH_SOURCE[0] = ce fichier , meme quand il est charge par source)
 # "Local" : variables visibles seulement dans la fonction 
   local acces="$(dirname "${BASH_SOURCE[0]}")/../access.log"
