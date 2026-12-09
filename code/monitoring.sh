@@ -111,7 +111,7 @@ monitoring_boucle() {
     done
 
     trap - INT
-    [ -n "$ancien_trap"] && eval"$ancien_trap"
+    [ -n "$ancien_trap"] && eval "$ancien_trap"
     echo
     echo "Monitoring arrêté proprement."
     return 0
