@@ -1,7 +1,6 @@
 #!/bin/bash
 # Chargement des fichiers contenant les fonctions du projet
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 source "$SCRIPT_DIR/monitoring.sh"
 source "$SCRIPT_DIR/logs.sh"
 source "$SCRIPT_DIR/audit.sh"
