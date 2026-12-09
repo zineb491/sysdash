@@ -10,4 +10,4 @@ source "$SCRIPT_DIR/menu.sh"
 trap 'echo -e "\nFermeture de SYSDASH..."; exit 0' SIGINT
 
 # Lancement du menu principal
-menu_principal
+menu_principal "$@"
