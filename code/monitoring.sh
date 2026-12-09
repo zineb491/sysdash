@@ -72,7 +72,7 @@ monitoring_etats() {
 # $1 = cpu ou mem
 monitoring_top() {
     local col=2                                      # colonne 2 = temps CPU
-    [ "$1"="mem" ] && col=3                        # colonne 3 = mémoire
+    [ "$1" = "mem" ] && col=3                        # colonne 3 = mémoire
     printf "%-7s %-10s %-10s %-5s %s\n" PID TEMPS_CPU MEM_Ko ETAT NOM
     monitoring_lire_processus | sort -k"$col","$col" -nr | head -n 10 |
         awk '{printf "%-7s %-10s %-10s %-5s %s\n", $1, $2, $3, $4, $5}'
